@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terre d'Ambre · Lepyo Studio</title>
+<meta name="description" content="Terre d'Ambre, jeu de stratégie en temps réel médiéval pour téléphone. Bâtissez votre clan, traversez 4 âges et repoussez la Horde des Cendres.">
+<meta property="og:title" content="Terre d'Ambre">
+<meta property="og:description" content="Bâtissez votre clan, traversez 4 âges et repoussez la Horde des Cendres.">
+<meta property="og:image" content="https://axepyo.github.io/terre-ambre/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--bleu:#1d3a8a;--bleu2:#0f1f4d;--or:#e8b64a;--or2:#b8862b;--parch:#f4ead3;--encre:#2b2218}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 'Alegreya Sans',system-ui,sans-serif;color:var(--encre);background:var(--parch)}
+h1,h2,h3{font-family:'Alegreya',Georgia,serif;font-weight:800;line-height:1.2;margin:0 0 .4em}
+a{color:var(--bleu)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header.top{background:var(--bleu2);color:#fff;font-size:15px}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:46px}
+header.top a{color:#fff;text-decoration:none}
+header.top b{font-family:'Alegreya SC',Georgia,serif;letter-spacing:.04em;color:var(--or)}
+.hero{position:relative;background:#0f1f4d}
+.hero img{display:block;width:100%;height:auto;max-height:78vh;object-fit:cover;object-position:center 30%}
+.hero .bandeau{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 24px;background:linear-gradient(transparent,rgba(10,18,48,.92));color:#fff;text-align:center}
+.hero p{margin:0 auto;max-width:760px;font-size:clamp(18px,2.4vw,24px);text-shadow:0 2px 6px #000}
+.dispo{display:inline-block;margin-top:14px;padding:8px 18px;border:2px solid var(--or);border-radius:30px;color:var(--or);font-family:'Alegreya',serif;font-weight:700;background:rgba(15,31,77,.6)}
+section{padding:56px 0}
+h2{font-size:clamp(26px,3.6vw,36px);color:var(--bleu2);text-align:center}
+h2:after{content:"";display:block;width:90px;height:3px;margin:12px auto 0;background:linear-gradient(90deg,transparent,var(--or2),transparent)}
+.intro{max-width:760px;margin:0 auto;text-align:center;font-size:19px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;margin-top:34px}
+.feat figure{margin:0;background:#fffaf0;border:1px solid #e3d3ad;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px rgba(60,40,10,.12)}
+.feat img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.feat figcaption{padding:16px 20px 20px}
+.feat h3{font-size:22px;color:var(--bleu)}
+.feat p{margin:0}
+.galerie{background:var(--bleu2);color:#fff}
+.galerie h2{color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.grid a{display:block;border-radius:8px;overflow:hidden;border:2px solid rgba(232,182,74,.35);transition:transform .15s,border-color .15s}
+.grid a:hover{transform:scale(1.02);border-color:var(--or)}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.grid a{color:#f4ead3;text-decoration:none}.grid span{display:block;padding:7px 12px;font-size:15px;background:rgba(0,0,0,.35)}
+.heros{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:36px;align-items:center}
+.heros img{width:100%;height:auto;border-radius:10px}
+.prix{max-width:760px;margin:0 auto;text-align:center}
+.prix ul{display:inline-block;text-align:left;margin:10px 0 0;padding-left:22px}
+footer{background:#1a140c;color:#cfc2a6;font-size:15px;padding:30px 0}
+footer a{color:var(--or)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
+.en{font-size:15px;color:#6b5c44;text-align:center;max-width:760px;margin:26px auto 0}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:92vh;border-radius:6px}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}@media (max-width:700px){.grid{grid-template-columns:1fr}.heros{grid-template-columns:1fr}.heros img{max-width:260px;margin:0 auto;display:block}.hero img{max-height:none}.hero .bandeau{position:static;padding:20px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="../"><b>Lepyo Studio</b></a><a href="#galerie">Captures</a></div></header>
+
+<div class="hero">
+  <img src="img/hero.webp" width="1672" height="941" alt="Terre d'Ambre : La Braise et l'Aube">
+  <div class="bandeau">
+    <p>La Horde des Cendres a brûlé votre hameau. À la tête du Clan de l'Aube, relevez votre peuple et reprenez le pays d'Ambre.</p>
+    <span class="dispo">Bientôt sur Google Play et l'App Store</span>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <h2>Un jeu de stratégie médiéval, pensé pour le téléphone</h2>
+  <p class="intro">Terre d'Ambre est un jeu de stratégie en temps réel où tout se joue au doigt, sans clavier ni souris. Récoltez, bâtissez, traversez quatre âges et menez vos armées contre la Horde des Cendres.</p>
+  <div class="feat">
+    <figure><img src="img/royaume-800.webp" width="800" height="450" alt="Une ville du Clan de l'Aube avec ses maisons, ses champs et son Grand Hall"><figcaption><h3>Bâtissez et récoltez</h3><p>Vos paysans coupent le bois, cultivent les champs, chassent, pêchent et minent la pierre et l'or. Agrandissez votre territoire avec des entrepôts, des tours et des forteresses.</p></figcaption></figure>
+    <figure><img src="img/chateau-800.webp" width="800" height="450" alt="Le château et le Grand Hall à l'Âge des Légendes"><figcaption><h3>Traversez quatre âges</h3><p>Âge des Clans, des Bannières, des Couronnes et des Légendes : vos bâtiments changent d'allure et vos soldats s'équipent mieux à chaque âge.</p></figcaption></figure>
+    <figure><img src="img/siege-800.webp" width="800" height="450" alt="L'armée du Clan de l'Aube assiège un chantier de la Horde"><figcaption><h3>Menez vos armées</h3><p>Miliciens, lanciers, archers, épéistes, arbalétriers, cavaliers, béliers, catapultes et galères. Chaque unité a ses contres. Vos soldats peuvent perdre courage, fuir, puis se rallier.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="galerie" class="galerie"><div class="wrap">
+  <h2>Captures du jeu</h2>
+  <div class="grid">
+    <a href="img/royaume.webp"><img src="img/royaume-800.webp" width="800" height="450" loading="lazy" alt="Ville à l'Âge des Couronnes"><span>Une ville à l'Âge des Couronnes</span></a>
+    <a href="img/siege.webp"><img src="img/siege-800.webp" width="800" height="450" loading="lazy" alt="Siège d'un chantier de la Horde"><span>Assaut sur un chantier de la Horde</span></a>
+    <a href="img/chateau.webp"><img src="img/chateau-800.webp" width="800" height="450" loading="lazy" alt="Château de l'Âge des Légendes"><span>Le château de l'Âge des Légendes</span></a>
+    <a href="img/horde.webp"><img src="img/horde-800.webp" width="800" height="450" loading="lazy" alt="Ville de la Horde des Cendres"><span>Le camp de la Horde des Cendres</span></a>
+    <a href="img/bataille.webp"><img src="img/bataille-800.webp" width="800" height="450" loading="lazy" alt="Bataille au bord de l'eau"><span>Choc des armées au bord de l'eau</span></a>
+    <a href="img/village.webp"><img src="img/village-800.webp" width="800" height="450" loading="lazy" alt="Village de l'Âge des Bannières"><span>Un village de l'Âge des Bannières</span></a>
+    <a href="img/caserne.webp"><img src="img/caserne-800.webp" width="800" height="450" loading="lazy" alt="Former ses soldats à la caserne"><span>Former ses soldats à la caserne</span></a>
+    <a href="img/belier.webp"><img src="img/belier-800.webp" width="800" height="450" loading="lazy" alt="La Horde attaque avec un bélier"><span>La Horde attaque avec un bélier</span></a>
+    <a href="img/debut.webp"><img src="img/debut-800.webp" width="800" height="450" loading="lazy" alt="Début de partie à l'Âge des Clans"><span>Les débuts, à l'Âge des Clans</span></a>
+  </div>
+</div></section>
+
+<section><div class="wrap heros">
+  <img src="img/heros.webp" width="640" height="941" loading="lazy" alt="Aldric et Maëlle, héros du Clan de l'Aube">
+  <div>
+    <h2 style="text-align:left">Une campagne de 10 scénarios</h2>
+    <p>« La Braise et l'Aube » suit Aldric et Maëlle, de la reconstruction de leur clan jusqu'à l'assaut de la Forteresse noire. Trois étoiles par mission, des récompenses à débloquer et un mode Défi pour les plus aguerris.</p>
+    <p>En partie libre, jouez le Clan de l'Aube ou la Horde des Cendres, choisissez votre héros, la carte et sa taille, et affrontez jusqu'à 4 adversaires, du niveau Débutant à Impitoyable.</p>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap prix">
+  <h2>Gratuit à essayer, aucune pub imposée</h2>
+  <p>Les 4 premiers scénarios et la partie libre contre une IA sont gratuits. Un achat unique débloque tout, pour toujours et sans aucune pub. Pas d'abonnement.</p>
+  <ul><li>Hors ligne, sauvegarde automatique sur votre téléphone</li><li>En français et en anglais</li><li>Android et iPhone</li></ul>
+  <p class="en"><b>English:</b> Terre d'Ambre is a real-time strategy game made for phones. Build your clan, rise through 4 ages and drive back the Ash Horde. Free to try, one purchase unlocks everything, no forced ads.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Lepyo Studio · Contact : <a href="mailto:terredambre.jeu@gmail.com">terredambre.jeu@gmail.com</a></span>
+  <span><a href="confidentialite.html">Politique de confidentialité</a> · <a href="../mentions-legales.html">Mentions légales</a></span>
+</div></footer>
+
+<div id="lb"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.grid a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();li.src=a.href;li.alt=a.querySelector('img').alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
